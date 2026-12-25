@@ -211,3 +211,5 @@ All languages can use Voltaire via the C-FFI interface (`src/c_api.zig`).
 ---
 
 MIT License - see [LICENSE](./LICENSE)
+
+<!-- docs: fix whitespace -->
